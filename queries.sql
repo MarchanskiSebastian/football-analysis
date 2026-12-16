@@ -55,6 +55,7 @@ SELECT
 FROM EPL_20_21
 WHERE Mins >= 90
 GROUP BY Position_Clean
+HAVING COUNT(*) >= 10  -- same filter as the notebook
 ORDER BY avg_goals_per90 DESC;
 
 -- Players overperforming vs xG (min 500 minutes, attackers only)
